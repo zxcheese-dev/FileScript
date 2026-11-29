@@ -75,7 +75,7 @@ $ Case 2
 println count 10 + 15
 ```
 
-*Also count can work with variables*
+*Count can work with variables*
 
 ```
 var num1 10
@@ -83,5 +83,8 @@ var num2 15
 
 println count num1 + num2
 ```
+
+*Syntax of this command:*
+```count <number> <operation> <number>```
 
 *Also, count doesn't have only +, it also has operations * (multiply), / (divide) and - (subtraction)*
