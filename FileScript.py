@@ -731,7 +731,7 @@ def lang(line):
                             webbrowser.open(variables[parts[1]])
                         else:
                             if (dump_split[1][0][0] == '"' and dump_split[-1][-1][-1] == '"') or (dump_split[1][0][0] == "'" and dump_split[-1][-1][-1] == "'"):
-                                webbrowser.open(parts[1])
+                                webbrowser.open_new(parts[1])
                             else:
                                 raise ValueError(f"OpenLink cannot use value like '{parts[1]}'")
                     else:
