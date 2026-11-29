@@ -56,7 +56,6 @@ $ It will require an input from user
 ```
 
 *Syntax of this command:*
-
 ```input <text'> <name>```
 * Where ' means that this argument not necessary.*
 
