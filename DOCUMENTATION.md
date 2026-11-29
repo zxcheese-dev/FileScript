@@ -36,6 +36,13 @@ int num num
 
 *Now variable 'num' has integer, not string*
 
+*It also works with wtring, float or bool*
+
+*Syntax of this command:*
+```int <name> <variable>```
+
+*All of this commands use same syntax*
+
 # Input
 *You can input your text with command ```input```:*
 
