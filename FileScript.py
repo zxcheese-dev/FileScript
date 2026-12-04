@@ -18,7 +18,14 @@ skip = []
 fncs = {}
 fncreate = []
 always = ["endif"]
-cmdlist = ["println", "var", "input", "open", "write", "add", "create", "wait", "fnc", "endfnc", "count", "return", "ls", "?exist", "if", "else", "endif", "remove", "root", "reboot", "AutoReg", "run", "pass", "error", "import", "always", "enough"]
+cmdlist = [
+    "println", "var", "input", "open", "write", "add", "create",
+    "wait", "fnc", "endfnc", "count", "return", "ls", "?exist",
+    "if", "else", "endif", "remove", "root", "reboot", "AutoReg",
+    "run", "pass", "error", "import", "always", "enough",
+    "int", "float", "string", "bool", "while", "endwhl", "break",
+    "python", "endpy", "OpenLink", "exec"
+]
 pycode = []
 
 def num_check(arg):
