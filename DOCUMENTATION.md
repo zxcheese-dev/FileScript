@@ -1,5 +1,7 @@
 # FileScript Language Documentation
 
+###### *27 November 2026.*
+
 **FileScript** (`.fssc`) is a lightweight, interpreted scripting language written in Python, designed for file system automation, Windows system administration tasks, basic control flow, and inline Python interoperability.
 
 *Created by zxcheese.*
